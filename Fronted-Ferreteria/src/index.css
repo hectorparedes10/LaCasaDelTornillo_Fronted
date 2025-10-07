@@ -1,0 +1,10 @@
+/* Mal ejemplo */
+body {
+  font-family: "Arial, sans-serif;" /* <- ERROR: comilla no cerrada */
+}
+
+/* Correcto */
+body {
+  font-family: "Arial, sans-serif";
+}
+
